@@ -1,4 +1,5 @@
-s
+## General process
+not pyimpute specific, just an overview of how one would generally approach these problems
 
 1. Loading spatial data
 	* Easiest method: import table containing training observations with both explanatory and response variables.  
